@@ -1305,5 +1305,10 @@
     },
     "feed": {
         "noItems": "No items"
+    },
+    "tvheadend": {
+        "upcoming": "Upcoming",
+        "finished": "Finished",
+        "failed": "Failed"
     }
 }
